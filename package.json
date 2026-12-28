@@ -1,0 +1,23 @@
+{
+  "name": "kesari-nandan-events",
+  "version": "1.0.0",
+  "description": "Kesari Nandan Events — Corporate & Luxury Event Management Website in Indore, MP",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "kesari-nandan-events",
+    "corporate-events-indore",
+    "event-management",
+    "nodejs",
+    "express"
+  ],
+  "author": "Kesari Nandan Events",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0"
+  }
+}

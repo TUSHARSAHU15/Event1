@@ -1,0 +1,94 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand-col">
+        <a href="#home" class="footer-logo-wrap">
+          <img src="<%= site.brand.logo %>" alt="<%= site.brand.name %>" class="footer-logo-img" />
+        </a>
+        <p class="footer-about">
+          Crafting unforgettable corporate events, product launches, award nights, and grand celebrations across Indore and Madhya Pradesh with precision, elegance, and an in-house 210+ production crew.
+        </p>
+        <div class="footer-socials">
+          <a href="<%= site.brand.social.instagram %>" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="<%= site.brand.social.youtube %>" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="social-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><rect x="2" y="5" width="20" height="14" rx="4"/><polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="<%= site.brand.social.linkedin %>" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><rect x="2" y="2" width="20" height="20" rx="4"/><path d="M8 11v5M8 8v.01M12 16v-5m0 2a2 2 0 0 1 4 0v3"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#solutions">Corporate Solutions</a></li>
+          <li><a href="#excellence">AV &amp; Production</a></li>
+          <li><a href="#celebrations">Weddings &amp; Galas</a></li>
+          <li><a href="#portfolio">Our Portfolio</a></li>
+          <li><a href="#faqs">Corporate FAQs</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Corporate Services</h4>
+        <ul class="footer-links">
+          <li><a href="#solutions">Product Launch Events</a></li>
+          <li><a href="#solutions">Annual Conferences</a></li>
+          <li><a href="#solutions">Award Ceremonies</a></li>
+          <li><a href="#solutions">Dealer &amp; Partner Meets</a></li>
+          <li><a href="#solutions">Brand Activations</a></li>
+          <li><a href="#solutions">Corporate Gala Dinners</a></li>
+          <li><a href="#solutions">Team Building Retreats</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Get in Touch</h4>
+        <ul class="footer-contact-list">
+          <li>
+            <span class="fc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <span><%= site.brand.address %></span>
+          </li>
+          <li>
+            <span class="fc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </span>
+            <a href="tel:<%= site.brand.phoneHref %>"><%= site.brand.phoneDisplay %></a>
+          </li>
+          <li>
+            <span class="fc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </span>
+            <a href="mailto:<%= site.brand.email %>"><%= site.brand.email %></a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <%= site.brand.year %> <strong><%= site.brand.name %></strong>. All Rights Reserved.</p>
+      <p class="footer-bottom-right">Corporate &amp; Luxury Event Management • Indore, Madhya Pradesh</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp Quick Connect -->
+<a
+  href="https://wa.me/<%= site.brand.whatsappNumber %>?text=Hello%20Kesari%20Nandan%20Events%2C%20I%20would%20like%20to%20enquire%20about%20planning%20an%20event%20in%20Indore."
+  target="_blank"
+  rel="noopener noreferrer"
+  class="whatsapp-float"
+  aria-label="Chat on WhatsApp"
+>
+  <svg viewBox="0 0 32 32" width="24" height="24" fill="currentColor" aria-hidden="true">
+    <path d="M16.004 2.667C8.64 2.667 2.667 8.64 2.667 16.004c0 2.353.615 4.65 1.783 6.674L2.55 29.45l6.943-1.822a13.27 13.27 0 0 0 6.511 1.707c7.364 0 13.337-5.973 13.337-13.331 0-7.364-5.973-13.337-13.337-13.337zm7.768 18.814c-.325.915-1.91 1.751-2.646 1.855-.694.101-1.588.144-2.564-.164-.59-.188-1.348-.438-2.323-.858-4.088-1.763-6.758-5.88-6.963-6.153-.204-.272-1.662-2.212-1.662-4.219 0-2.008 1.052-2.995 1.425-3.404.374-.408.816-.51 1.088-.51.272 0 .544.003.782.014.252.012.589-.095.921.704.34.817 1.156 2.823 1.258 3.027.102.204.17.442.034.714-.136.272-.204.442-.408.68-.204.238-.429.532-.612.714-.204.204-.417.425-.179.834.238.408 1.059 1.747 2.273 2.829 1.562 1.392 2.879 1.825 3.287 2.029.408.204.646.17.884-.102.238-.272 1.02-1.19 1.292-1.598.272-.408.544-.34.918-.204.374.136 2.38 1.122 2.788 1.326.408.204.68.306.782.476.102.17.102.986-.223 1.901z"/>
+  </svg>
+  <span class="whatsapp-label">WhatsApp Us</span>
+</a>
