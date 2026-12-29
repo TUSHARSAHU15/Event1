@@ -47,9 +47,24 @@
           <button type="button" class="btn btn-hero-white open-enquiry-btn" data-service="Corporate Event">
             <%= site.hero.primaryCta %> <span class="arrow" aria-hidden="true">→</span>
           </button>
-          <a href="#solutions" class="btn btn-hero-ghost" id="heroSecondaryCta">
-            <%= site.hero.secondaryCta %>
-          </a>
+          <button
+            type="button"
+            class="btn btn-hero-ghost header-mode-tab hero-mode-btn <%= activeTab === 'corporate' ? 'active' : '' %>"
+            data-switch-tab="corporate"
+            role="tab"
+            aria-selected="<%= activeTab === 'corporate' ? 'true' : 'false' %>"
+          >
+            Corporate
+          </button>
+          <button
+            type="button"
+            class="btn btn-hero-ghost header-mode-tab hero-mode-btn <%= activeTab === 'wedding' ? 'active' : '' %>"
+            data-switch-tab="wedding"
+            role="tab"
+            aria-selected="<%= activeTab === 'wedding' ? 'true' : 'false' %>"
+          >
+            Wedding
+          </button>
         </div>
 
         <div class="hero-trust-strip reveal">

@@ -234,6 +234,30 @@ section[data-section] {
   color: #ffffff;
 }
 
+/* Hero Corporate / Wedding tab buttons next to Enquire Now */
+.hero-ctas .hero-mode-btn {
+  padding: 15px 30px;
+  border-radius: 12px;
+  font-size: 1.02rem;
+  font-weight: 600;
+  border-width: 1px;
+}
+
+.hero-ctas .hero-mode-btn.active {
+  background: linear-gradient(135deg, var(--gold) 0%, #ebc978 100%);
+  color: #120f0d;
+  border-color: var(--gold-light);
+  box-shadow: 0 10px 26px rgba(212, 161, 67, 0.35);
+}
+
+.hero-ctas .hero-mode-btn:hover {
+  color: #ffffff;
+}
+
+.hero-ctas .hero-mode-btn.active:hover {
+  color: #120f0d;
+}
+
 .btn-outline {
   background: transparent;
   color: var(--ink);
