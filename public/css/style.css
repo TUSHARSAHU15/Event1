@@ -2737,3 +2737,72 @@ body[data-page="corporate"] .hero-corporate .hero-glow {
     margin: 0 auto;
   }
 }
+
+/* ==========================================================================
+   Scrolled Header — Keep Dark Theme (same look as top of page)
+   ========================================================================== */
+.site-header.scrolled {
+  background: rgba(13, 11, 10, 0.9);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 6px 28px rgba(0, 0, 0, 0.35);
+  border-bottom: 1px solid rgba(212, 161, 67, 0.22);
+}
+
+.site-header.scrolled .brand-name-main {
+  color: #f4dca0;
+}
+
+.site-header.scrolled .brand-name-sub {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.site-header.scrolled .nav-link {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.site-header.scrolled .nav-link:hover {
+  color: var(--gold-light);
+}
+
+.site-header.scrolled .header-mode-tabs {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(212, 161, 67, 0.38);
+}
+
+.site-header.scrolled .header-mode-tab {
+  color: rgba(255, 255, 255, 0.84);
+}
+
+.site-header.scrolled .header-mode-tab:hover {
+  color: var(--gold-light);
+}
+
+.site-header.scrolled .header-mode-tab.active {
+  background: linear-gradient(135deg, var(--gold) 0%, #ebc978 100%);
+  color: #120f0d;
+  box-shadow: 0 4px 14px rgba(212, 161, 67, 0.35);
+}
+
+.site-header.scrolled .header-mode-tab.tab-wedding {
+  color: #ffd0ab;
+}
+
+.site-header.scrolled .header-mode-tab.tab-wedding:hover {
+  color: #ffb27a;
+}
+
+.site-header.scrolled .header-mode-tab.tab-wedding.active {
+  background: linear-gradient(135deg, var(--kesari) 0%, #f6a05a 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(232, 93, 26, 0.4);
+}
+
+.site-header.scrolled .mobile-menu-toggle {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.site-header.scrolled .mobile-menu-toggle span {
+  background: #ffffff;
+}
