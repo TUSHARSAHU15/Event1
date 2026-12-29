@@ -67,6 +67,47 @@
         </svg>
       </div>
     </section>
+    <% } else if (page === 'wedding') { %>
+    <section class="hero hero-wedding" id="home" style="--hero-bg: url('<%= hero.bgImage %>');">
+      <div class="hero-overlay"></div>
+      <div class="hero-glow"></div>
+
+      <div class="container hero-corp-inner">
+        <div class="hero-corp-copy reveal">
+          <span class="corp-eyebrow"><span class="corp-eyebrow-dot" aria-hidden="true"></span> Weddings &amp; Celebrations</span>
+          <p class="hero-script"><%= hero.scriptTitle %></p>
+          <h1 class="hero-title">
+            <span class="thin"><%= hero.titlePrefix %></span>
+            <span class="highlight"><%= hero.titleHighlight %></span>
+            <span class="thin"><%= hero.titleSuffix %></span>
+          </h1>
+          <p class="hero-subtitle"><%= hero.subtitle %></p>
+
+          <div class="hero-ctas reveal">
+            <button type="button" class="btn btn-hero-white open-enquiry-btn" data-service="Wedding & Luxury Celebration">
+              <%= hero.primaryCta %> <span class="arrow" aria-hidden="true">→</span>
+            </button>
+            <a href="#wedding-functions" class="btn btn-hero-ghost">Explore Wedding Functions</a>
+          </div>
+
+          <div class="hero-trust-strip reveal">
+            <span><strong>210+</strong> In-House Crew</span>
+            <span class="dot">•</span>
+            <span>Royal Decor &amp; Mandaps</span>
+            <span class="dot">•</span>
+            <span>Chhattisgarh</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 130" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0,48 C240,120 480,0 720,58 C960,116 1200,18 1440,66 L1440,130 L0,130 Z" fill="rgba(255,255,255,0.22)" />
+          <path d="M0,74 C280,10 560,124 860,64 C1120,12 1300,88 1440,54 L1440,130 L0,130 Z" fill="rgba(255,255,255,0.52)" />
+          <path d="M0,88 C320,132 620,38 960,90 C1180,122 1330,72 1440,86 L1440,130 L0,130 Z" fill="#ffffff" />
+        </svg>
+      </div>
+    </section>
     <% } else { %>
     <section class="hero" id="home" style="--hero-bg: url('<%= hero.bgImage %>');">
       <div class="hero-overlay"></div>
@@ -88,7 +129,7 @@
         <p class="hero-subtitle reveal"><%= hero.subtitle %></p>
 
         <div class="hero-ctas reveal">
-          <button type="button" class="btn btn-hero-white open-enquiry-btn" data-service="<%= page === 'wedding' ? 'Wedding & Luxury Celebration' : 'Corporate Event' %>">
+          <button type="button" class="btn btn-hero-white open-enquiry-btn" data-service="Corporate Event">
             <%= hero.primaryCta %> <span class="arrow" aria-hidden="true">→</span>
           </button>
           <a
