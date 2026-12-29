@@ -1,8 +1,9 @@
+<% const fHome = page === 'home'; const fCorp = page === 'corporate'; const fWed = page === 'wedding'; %>
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-col footer-brand-col">
-        <a href="#home" class="footer-logo-wrap">
+        <a href="<%= fHome ? '#home' : '/' %>" class="footer-logo-wrap">
           <img src="<%= site.brand.logo %>" alt="<%= site.brand.name %>" class="footer-logo-img" />
         </a>
         <p class="footer-about">
@@ -24,26 +25,26 @@
       <div class="footer-col">
         <h4 class="footer-heading">Quick Links</h4>
         <ul class="footer-links">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#solutions" data-switch-tab="corporate">Corporate Solutions</a></li>
-          <li><a href="#excellence" data-switch-tab="corporate">AV &amp; Production</a></li>
-          <li><a href="#celebrations" data-switch-tab="wedding">Weddings &amp; Galas</a></li>
-          <li><a href="#portfolio">Our Portfolio</a></li>
-          <li><a href="#faqs" data-switch-tab="corporate">Corporate FAQs</a></li>
-          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="<%= fHome ? '#home' : '/' %>">Home</a></li>
+          <li><a href="<%= fCorp ? '#solutions' : '/corporate#solutions' %>">Corporate Solutions</a></li>
+          <li><a href="<%= fCorp ? '#excellence' : '/corporate#excellence' %>">AV &amp; Production</a></li>
+          <li><a href="<%= fWed ? '#celebrations' : '/wedding#celebrations' %>">Weddings &amp; Galas</a></li>
+          <li><a href="<%= fHome ? '/corporate#portfolio' : '#portfolio' %>">Our Portfolio</a></li>
+          <li><a href="<%= fCorp ? '#faqs' : '/corporate#faqs' %>">Corporate FAQs</a></li>
+          <li><a href="<%= fHome ? '/corporate#contact' : '#contact' %>">Contact Us</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
         <h4 class="footer-heading">Corporate Services</h4>
         <ul class="footer-links">
-          <li><a href="#solutions" data-switch-tab="corporate">Product Launch Events</a></li>
-          <li><a href="#solutions" data-switch-tab="corporate">Annual Conferences</a></li>
-          <li><a href="#solutions" data-switch-tab="corporate">Award Ceremonies</a></li>
-          <li><a href="#solutions" data-switch-tab="corporate">Dealer &amp; Partner Meets</a></li>
-          <li><a href="#solutions" data-switch-tab="corporate">Brand Activations</a></li>
-          <li><a href="#solutions" data-switch-tab="corporate">Corporate Gala Dinners</a></li>
-          <li><a href="#solutions" data-switch-tab="corporate">Team Building Retreats</a></li>
+          <li><a href="<%= fCorp ? '#solutions' : '/corporate#solutions' %>">Product Launch Events</a></li>
+          <li><a href="<%= fCorp ? '#solutions' : '/corporate#solutions' %>">Annual Conferences</a></li>
+          <li><a href="<%= fCorp ? '#solutions' : '/corporate#solutions' %>">Award Ceremonies</a></li>
+          <li><a href="<%= fCorp ? '#solutions' : '/corporate#solutions' %>">Dealer &amp; Partner Meets</a></li>
+          <li><a href="<%= fCorp ? '#solutions' : '/corporate#solutions' %>">Brand Activations</a></li>
+          <li><a href="<%= fCorp ? '#solutions' : '/corporate#solutions' %>">Corporate Gala Dinners</a></li>
+          <li><a href="<%= fCorp ? '#solutions' : '/corporate#solutions' %>">Team Building Retreats</a></li>
         </ul>
       </div>
 

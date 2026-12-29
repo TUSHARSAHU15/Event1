@@ -458,6 +458,17 @@ section[data-section] {
   color: var(--gold-light);
 }
 
+a.header-mode-tab {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+a.hero-mode-btn {
+  text-decoration: none;
+}
+
 .header-mode-tab.active {
   background: linear-gradient(135deg, var(--gold) 0%, #ebc978 100%);
   color: #120f0d;

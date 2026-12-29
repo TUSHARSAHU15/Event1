@@ -37,16 +37,16 @@ function saveEnquiry(entry) {
 
 // Primary page routes
 app.get('/', (req, res) => {
-  const activeTab = req.query.tab === 'wedding' ? 'wedding' : 'corporate';
-  res.render('index', { site: siteData, activeTab });
+  if (req.query.tab === 'wedding') return res.redirect('/wedding');
+  res.render('index', { site: siteData, activeTab: 'home', page: 'home' });
 });
 
 app.get('/corporate', (req, res) => {
-  res.render('index', { site: siteData, activeTab: 'corporate' });
+  res.render('index', { site: siteData, activeTab: 'corporate', page: 'corporate' });
 });
 
 app.get('/wedding', (req, res) => {
-  res.render('index', { site: siteData, activeTab: 'wedding' });
+  res.render('index', { site: siteData, activeTab: 'wedding', page: 'wedding' });
 });
 
 // JSON API: site services metadata

@@ -1,6 +1,7 @@
+<% const isHome = page === 'home'; %>
 <header class="site-header" id="siteHeader">
   <div class="container header-inner">
-    <a href="#home" class="header-brand" aria-label="<%= site.brand.name %> Home">
+    <a href="<%= isHome ? '#home' : '/' %>" class="header-brand" aria-label="<%= site.brand.name %> Home">
       <span class="header-logo-badge">
         <img src="<%= site.brand.logo %>" alt="<%= site.brand.name %> Logo" class="header-logo-img" />
       </span>
@@ -11,46 +12,48 @@
     </a>
 
     <nav class="header-nav" aria-label="Primary Navigation">
-      <!-- Corporate Sub-Menu -->
-      <a href="#solutions" class="nav-link" data-tab-scope="corporate" <%= activeTab !== 'corporate' ? 'hidden' : '' %>>Corporate Events</a>
-      <a href="#excellence" class="nav-link" data-tab-scope="corporate" <%= activeTab !== 'corporate' ? 'hidden' : '' %>>Capabilities</a>
-      <a href="#celebrations" class="nav-link" data-tab-scope="corporate" <%= activeTab !== 'corporate' ? 'hidden' : '' %>>Celebrations</a>
-      <a href="#portfolio" class="nav-link" data-tab-scope="corporate" <%= activeTab !== 'corporate' ? 'hidden' : '' %>>Portfolio</a>
-      <a href="#testimonials" class="nav-link" data-tab-scope="corporate" <%= activeTab !== 'corporate' ? 'hidden' : '' %>>Reviews</a>
-      <a href="#faqs" class="nav-link" data-tab-scope="corporate" <%= activeTab !== 'corporate' ? 'hidden' : '' %>>FAQs</a>
-      <a href="#contact" class="nav-link" data-tab-scope="corporate" <%= activeTab !== 'corporate' ? 'hidden' : '' %>>Contact</a>
-
-      <!-- Wedding Sub-Menu -->
-      <a href="#venues" class="nav-link" data-tab-scope="wedding" <%= activeTab !== 'wedding' ? 'hidden' : '' %>>Wedding Venues</a>
-      <a href="#quick-enquiry" class="nav-link" data-tab-scope="wedding" <%= activeTab !== 'wedding' ? 'hidden' : '' %>>Plan Wedding</a>
-      <a href="#stats" class="nav-link" data-tab-scope="wedding" <%= activeTab !== 'wedding' ? 'hidden' : '' %>>Why Us</a>
-      <a href="#celebrations" class="nav-link" data-tab-scope="wedding" <%= activeTab !== 'wedding' ? 'hidden' : '' %>>Wedding Services</a>
-      <a href="#portfolio" class="nav-link" data-tab-scope="wedding" <%= activeTab !== 'wedding' ? 'hidden' : '' %>>Wedding Gallery</a>
-      <a href="#testimonials" class="nav-link" data-tab-scope="wedding" <%= activeTab !== 'wedding' ? 'hidden' : '' %>>Couple Reviews</a>
-      <a href="#contact" class="nav-link" data-tab-scope="wedding" <%= activeTab !== 'wedding' ? 'hidden' : '' %>>Contact</a>
+      <% if (page === 'corporate') { %>
+        <a href="#solutions" class="nav-link">Corporate Events</a>
+        <a href="#excellence" class="nav-link">Capabilities</a>
+        <a href="#celebrations" class="nav-link">Celebrations</a>
+        <a href="#portfolio" class="nav-link">Portfolio</a>
+        <a href="#testimonials" class="nav-link">Reviews</a>
+        <a href="#faqs" class="nav-link">FAQs</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      <% } else if (page === 'wedding') { %>
+        <a href="#venues" class="nav-link">Wedding Venues</a>
+        <a href="#quick-enquiry" class="nav-link">Plan Wedding</a>
+        <a href="#stats" class="nav-link">Why Us</a>
+        <a href="#celebrations" class="nav-link">Wedding Services</a>
+        <a href="#portfolio" class="nav-link">Wedding Gallery</a>
+        <a href="#testimonials" class="nav-link">Couple Reviews</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      <% } else { %>
+        <a href="#home" class="nav-link">Home</a>
+        <a href="/corporate" class="nav-link">Corporate</a>
+        <a href="/wedding" class="nav-link">Wedding</a>
+      <% } %>
     </nav>
 
     <div class="header-actions">
       <!-- Top-Right 2-Tab Switcher (Corporate | Wedding) right next to Enquire Now -->
-      <div class="header-mode-tabs" role="tablist" aria-label="Filter Corporate or Wedding content">
-        <button
-          type="button"
+      <div class="header-mode-tabs" role="tablist" aria-label="Corporate or Wedding pages">
+        <a
+          href="/corporate"
           class="header-mode-tab <%= activeTab === 'corporate' ? 'active' : '' %>"
           role="tab"
           aria-selected="<%= activeTab === 'corporate' ? 'true' : 'false' %>"
-          data-switch-tab="corporate"
         >
           Corporate
-        </button>
-        <button
-          type="button"
+        </a>
+        <a
+          href="/wedding"
           class="header-mode-tab <%= activeTab === 'wedding' ? 'active' : '' %>"
           role="tab"
           aria-selected="<%= activeTab === 'wedding' ? 'true' : 'false' %>"
-          data-switch-tab="wedding"
         >
           Wedding
-        </button>
+        </a>
       </div>
 
       <button type="button" class="btn btn-primary btn-sm open-enquiry-btn" data-service="Corporate Event">
@@ -68,46 +71,47 @@
   <!-- Mobile Navigation Drawer -->
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
     <div class="mobile-drawer-inner">
-      <div class="mobile-mode-tabs" role="tablist" aria-label="Mobile Corporate or Wedding filter">
-        <button
-          type="button"
+      <div class="mobile-mode-tabs" role="tablist" aria-label="Mobile Corporate or Wedding pages">
+        <a
+          href="/corporate"
           class="header-mode-tab <%= activeTab === 'corporate' ? 'active' : '' %>"
           role="tab"
           aria-selected="<%= activeTab === 'corporate' ? 'true' : 'false' %>"
-          data-switch-tab="corporate"
         >
           Corporate
-        </button>
-        <button
-          type="button"
+        </a>
+        <a
+          href="/wedding"
           class="header-mode-tab <%= activeTab === 'wedding' ? 'active' : '' %>"
           role="tab"
           aria-selected="<%= activeTab === 'wedding' ? 'true' : 'false' %>"
-          data-switch-tab="wedding"
         >
           Wedding
-        </button>
+        </a>
       </div>
 
-      <a href="#home" class="mobile-nav-link">Home</a>
+      <a href="<%= isHome ? '#home' : '/' %>" class="mobile-nav-link">Home</a>
 
-      <!-- Corporate Mobile Sub-Menu -->
-      <a href="#solutions" class="mobile-nav-link" data-tab-scope="corporate" <%= activeTab !== 'corporate' ? 'hidden' : '' %>>Corporate Events</a>
-      <a href="#excellence" class="mobile-nav-link" data-tab-scope="corporate" <%= activeTab !== 'corporate' ? 'hidden' : '' %>>Capabilities</a>
-      <a href="#celebrations" class="mobile-nav-link" data-tab-scope="corporate" <%= activeTab !== 'corporate' ? 'hidden' : '' %>>Celebrations</a>
-      <a href="#portfolio" class="mobile-nav-link" data-tab-scope="corporate" <%= activeTab !== 'corporate' ? 'hidden' : '' %>>Portfolio</a>
-      <a href="#testimonials" class="mobile-nav-link" data-tab-scope="corporate" <%= activeTab !== 'corporate' ? 'hidden' : '' %>>Reviews</a>
-      <a href="#faqs" class="mobile-nav-link" data-tab-scope="corporate" <%= activeTab !== 'corporate' ? 'hidden' : '' %>>FAQs</a>
-      <a href="#contact" class="mobile-nav-link" data-tab-scope="corporate" <%= activeTab !== 'corporate' ? 'hidden' : '' %>>Contact</a>
-
-      <!-- Wedding Mobile Sub-Menu -->
-      <a href="#venues" class="mobile-nav-link" data-tab-scope="wedding" <%= activeTab !== 'wedding' ? 'hidden' : '' %>>Wedding Venues</a>
-      <a href="#quick-enquiry" class="mobile-nav-link" data-tab-scope="wedding" <%= activeTab !== 'wedding' ? 'hidden' : '' %>>Plan Wedding</a>
-      <a href="#stats" class="mobile-nav-link" data-tab-scope="wedding" <%= activeTab !== 'wedding' ? 'hidden' : '' %>>Why Us</a>
-      <a href="#celebrations" class="mobile-nav-link" data-tab-scope="wedding" <%= activeTab !== 'wedding' ? 'hidden' : '' %>>Wedding Services</a>
-      <a href="#portfolio" class="mobile-nav-link" data-tab-scope="wedding" <%= activeTab !== 'wedding' ? 'hidden' : '' %>>Wedding Gallery</a>
-      <a href="#testimonials" class="mobile-nav-link" data-tab-scope="wedding" <%= activeTab !== 'wedding' ? 'hidden' : '' %>>Couple Reviews</a>
-      <a href="#contact" class="mobile-nav-link" data-tab-scope="wedding" <%= activeTab !== 'wedding' ? 'hidden' : '' %>>Contact</a>
+      <% if (page === 'corporate') { %>
+        <a href="#solutions" class="mobile-nav-link">Corporate Events</a>
+        <a href="#excellence" class="mobile-nav-link">Capabilities</a>
+        <a href="#celebrations" class="mobile-nav-link">Celebrations</a>
+        <a href="#portfolio" class="mobile-nav-link">Portfolio</a>
+        <a href="#testimonials" class="mobile-nav-link">Reviews</a>
+        <a href="#faqs" class="mobile-nav-link">FAQs</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      <% } else if (page === 'wedding') { %>
+        <a href="#venues" class="mobile-nav-link">Wedding Venues</a>
+        <a href="#quick-enquiry" class="mobile-nav-link">Plan Wedding</a>
+        <a href="#stats" class="mobile-nav-link">Why Us</a>
+        <a href="#celebrations" class="mobile-nav-link">Wedding Services</a>
+        <a href="#portfolio" class="mobile-nav-link">Wedding Gallery</a>
+        <a href="#testimonials" class="mobile-nav-link">Couple Reviews</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      <% } else { %>
+        <a href="/corporate" class="mobile-nav-link">Corporate</a>
+        <a href="/wedding" class="mobile-nav-link">Wedding</a>
+      <% } %>
 
       <button type="button" class="btn btn-primary open-enquiry-btn mobile-cta" data-service="Corporate Event">
         Enquire Now →
