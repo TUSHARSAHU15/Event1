@@ -107,6 +107,7 @@
           <button type="button" class="btn btn-hero-white open-enquiry-btn" data-service="<%= page === 'wedding' ? 'Wedding & Luxury Celebration' : 'Corporate Event' %>">
             <%= hero.primaryCta %> <span class="arrow" aria-hidden="true">→</span>
           </button>
+          <% if (page !== 'wedding') { %>
           <a
             href="/corporate"
             class="btn btn-hero-ghost hero-mode-btn <%= activeTab === 'corporate' ? 'active' : '' %>"
@@ -119,6 +120,7 @@
           >
             Wedding
           </a>
+          <% } %>
         </div>
 
         <div class="hero-trust-strip reveal">
@@ -182,6 +184,15 @@
               <input type="text" name="name" placeholder="Full Name *" required aria-label="Full Name" />
               <input type="tel" name="phone" placeholder="Mobile Number *" required aria-label="Mobile Number" />
               <select name="eventType" id="quickEventType" aria-label="Event Type">
+                <% if (page === 'wedding') { %>
+                <option value="Wedding & Luxury Celebration">Wedding &amp; Celebration</option>
+                <option value="Roka & Engagement">Roka &amp; Engagement</option>
+                <option value="Haldi Ceremony">Haldi Ceremony</option>
+                <option value="Mehndi Night">Mehndi Night</option>
+                <option value="Sangeet Night">Sangeet Night</option>
+                <option value="Wedding Ceremony">Wedding Ceremony</option>
+                <option value="Reception">Reception</option>
+                <% } else { %>
                 <option value="Product Launch Events">Product Launch Event</option>
                 <option value="Annual Conferences">Annual Conference</option>
                 <option value="Award Ceremonies">Award Ceremony</option>
@@ -190,8 +201,6 @@
                 <option value="Corporate Gala Dinners">Corporate Gala Dinner</option>
                 <option value="Team Building Events">Team Building Event</option>
                 <option value="Political & Government Events">Political / Govt Event</option>
-                <% if (page === 'wedding') { %>
-                <option value="Wedding & Luxury Celebration">Wedding &amp; Celebration</option>
                 <% } %>
               </select>
               <input

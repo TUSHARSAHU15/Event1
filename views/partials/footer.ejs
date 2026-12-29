@@ -26,18 +26,35 @@
         <h4 class="footer-heading">Quick Links</h4>
         <ul class="footer-links">
           <li><a href="<%= fHome ? '#home' : '/' %>">Home</a></li>
+          <% if (fWed) { %>
+          <li><a href="#wedding-functions">Wedding Functions</a></li>
+          <li><a href="#celebrations">Wedding Services</a></li>
+          <li><a href="#portfolio">Wedding Gallery</a></li>
+          <li><a href="#testimonials">Couple Reviews</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+          <% } else { %>
           <li><a href="<%= fCorp ? '#solutions' : '/corporate#solutions' %>">Corporate Solutions</a></li>
           <li><a href="<%= fCorp ? '#excellence' : '/corporate#excellence' %>">AV &amp; Production</a></li>
           <% if (!fCorp) { %>
-          <li><a href="<%= fWed ? '#celebrations' : '/wedding#celebrations' %>">Weddings &amp; Galas</a></li>
+          <li><a href="/wedding#celebrations">Weddings &amp; Galas</a></li>
           <% } %>
           <li><a href="<%= fHome ? '/corporate#portfolio' : '#portfolio' %>">Our Portfolio</a></li>
           <li><a href="<%= fCorp ? '#faqs' : '/corporate#faqs' %>">Corporate FAQs</a></li>
           <li><a href="<%= fHome ? '/corporate#contact' : '#contact' %>">Contact Us</a></li>
+          <% } %>
         </ul>
       </div>
 
       <div class="footer-col">
+        <% if (fWed) { %>
+        <h4 class="footer-heading">Wedding Services</h4>
+        <ul class="footer-links">
+          <% site.weddingFunctions.forEach(function(fn) { %>
+          <li><a href="#wedding-functions"><%= fn.name %></a></li>
+          <% }); %>
+          <li><a href="#celebrations">Decor, Photography &amp; Catering</a></li>
+        </ul>
+        <% } else { %>
         <h4 class="footer-heading">Corporate Services</h4>
         <ul class="footer-links">
           <li><a href="<%= fCorp ? '#solutions' : '/corporate#solutions' %>">Product Launch Events</a></li>
@@ -48,6 +65,7 @@
           <li><a href="<%= fCorp ? '#solutions' : '/corporate#solutions' %>">Corporate Gala Dinners</a></li>
           <li><a href="<%= fCorp ? '#solutions' : '/corporate#solutions' %>">Team Building Retreats</a></li>
         </ul>
+        <% } %>
       </div>
 
       <div class="footer-col">
@@ -77,7 +95,7 @@
 
     <div class="footer-bottom">
       <p>© <%= site.brand.year %> <strong><%= site.brand.name %></strong>. All Rights Reserved.</p>
-      <p class="footer-bottom-right">Corporate &amp; Luxury Event Management • Chhattisgarh</p>
+      <p class="footer-bottom-right"><%= fWed ? 'Wedding &amp; Luxury Event Management' : 'Corporate &amp; Luxury Event Management' %> • Chhattisgarh</p>
     </div>
   </div>
 </footer>

@@ -25,6 +25,16 @@
         <div class="form-field">
           <label for="modalService">Event Type</label>
           <select id="modalService" name="eventType">
+            <% if (page === 'wedding') { %>
+            <option value="Wedding & Luxury Celebration">Wedding &amp; Luxury Celebration</option>
+            <option value="Roka & Engagement">Roka &amp; Engagement</option>
+            <option value="Haldi Ceremony">Haldi Ceremony</option>
+            <option value="Mehndi Night">Mehndi Night</option>
+            <option value="Sangeet Night">Sangeet Night</option>
+            <option value="Wedding Ceremony">Wedding Ceremony</option>
+            <option value="Reception">Reception</option>
+            <option value="Concert & Live Production">Concert &amp; Live Production</option>
+            <% } else { %>
             <option value="Corporate Event">Corporate Event (General)</option>
             <% site.corporateSolutions.forEach(function(item) { %>
               <option value="<%= item.title %>"><%= item.title %></option>
@@ -32,6 +42,7 @@
             <% if (page !== 'corporate') { %>
             <option value="Wedding & Luxury Celebration">Wedding &amp; Luxury Celebration</option>
             <option value="Concert & Live Production">Concert &amp; Live Production</option>
+            <% } %>
             <% } %>
           </select>
         </div>

@@ -241,10 +241,10 @@ const siteData = {
         'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=85'
     },
     {
-      title: 'Corporate Gala & Live Concert',
+      title: 'Sangeet Night & Live Concert',
       category: 'celebrations',
       tabGroup: 'wedding',
-      categoryLabel: 'Corporate Gala',
+      categoryLabel: 'Sangeet Night',
       location: 'Super Corridor Arena, Indore',
       image:
         'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=85'
