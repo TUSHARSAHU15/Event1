@@ -8,7 +8,7 @@ const siteData = {
     phoneHref: '+919826000000',
     whatsappNumber: '919826000000',
     email: 'hello@kesarinandanevents.in',
-    address: 'Vijay Nagar, AB Road, Indore, Madhya Pradesh 452010, India',
+    address: 'Raipur, Chhattisgarh 492001, India',
     logo: '/images/logo.png',
     year: new Date().getFullYear(),
     social: {
@@ -45,14 +45,14 @@ const siteData = {
   },
 
   venues: [
-    { name: 'Sayaji Hotel', city: 'Indore' },
-    { name: 'Indore Marriott', city: 'Vijay Nagar' },
-    { name: 'Sheraton Grand Palace', city: 'Indore' },
-    { name: 'Radisson Blu', city: 'Ring Road' },
-    { name: 'Brilliant Convention Centre', city: 'Indore' },
-    { name: 'Wow Crest', city: 'AB Road' },
-    { name: 'Effotel by Sayaji', city: 'Indore' },
-    { name: 'Grand Machal', city: 'Indore' }
+    { name: 'Sayaji Hotel', city: 'Raipur' },
+    { name: 'Raipur Marriott', city: 'Raipur' },
+    { name: 'Sheraton Grand Palace', city: 'Raipur' },
+    { name: 'Radisson Blu', city: 'Raipur' },
+    { name: 'Brilliant Convention Centre', city: 'Raipur' },
+    { name: 'Wow Crest', city: 'Raipur' },
+    { name: 'Effotel by Sayaji', city: 'Raipur' },
+    { name: 'Grand Machal', city: 'Raipur' }
   ],
 
   corporateSolutions: [
@@ -60,7 +60,7 @@ const siteData = {
       id: 'product-launch',
       title: 'Product Launch Events',
       description:
-        'Dramatic reveals, media management, influencer coordination, and live streaming for high-impact brand launches in Indore.',
+        'Dramatic reveals, media management, influencer coordination, and live streaming for high-impact brand launches in Raipur.',
       icon: 'rocket'
     },
     {
@@ -95,7 +95,7 @@ const siteData = {
       id: 'brand-activations',
       title: 'Brand Activations',
       description:
-        'Experiential marketing events, mall activations, roadshows, and brand campaigns across Indore and Madhya Pradesh.',
+        'Experiential marketing events, mall activations, roadshows, and brand campaigns across Chhattisgarh.',
       icon: 'sparkles'
     },
     {
@@ -131,7 +131,7 @@ const siteData = {
     scriptTitle: 'Precision & Production',
     titlePrefix: 'Corporate Events That Reflect Your',
     titleHighlight: "Brand's Excellence",
-    body: 'Kesari Nandan Events manages corporate events for manufacturers, IT companies, institutional leaders, and ambitious brands across Indore and Madhya Pradesh. Our 210-member production crew brings technical capabilities that match any corporate standard — from intimate executive board dinners to 500+ guest product launches.',
+    body: 'Kesari Nandan Events manages corporate events for manufacturers, IT companies, institutional leaders, and ambitious brands across Chhattisgarh. Our 210-member production crew brings technical capabilities that match any corporate standard — from intimate executive board dinners to 500+ guest product launches.',
     image:
       'https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1200&q=85',
     capabilities: [
@@ -200,7 +200,7 @@ const siteData = {
       category: 'corporate',
       tabGroup: 'corporate',
       categoryLabel: 'Product Launch',
-      location: 'Brilliant Convention Centre, Indore',
+      location: 'Brilliant Convention Centre, Raipur',
       image:
         'https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=900&q=85'
     },
@@ -209,7 +209,7 @@ const siteData = {
       category: 'conferences',
       tabGroup: 'corporate',
       categoryLabel: 'Annual Conference',
-      location: 'Indore Marriott Hotel',
+      location: 'Raipur Marriott Hotel',
       image:
         'https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=900&q=85'
     },
@@ -218,7 +218,7 @@ const siteData = {
       category: 'conferences',
       tabGroup: 'corporate',
       categoryLabel: 'Award Ceremony',
-      location: 'Sayaji Hotel, Indore',
+      location: 'Sayaji Hotel, Raipur',
       image:
         'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=85'
     },
@@ -227,7 +227,7 @@ const siteData = {
       category: 'corporate',
       tabGroup: 'corporate',
       categoryLabel: 'Dealer Meet',
-      location: 'Radisson Blu, Indore',
+      location: 'Radisson Blu, Raipur',
       image:
         'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=85'
     },
@@ -236,7 +236,7 @@ const siteData = {
       category: 'celebrations',
       tabGroup: 'wedding',
       categoryLabel: 'Luxury Wedding',
-      location: 'Sheraton Grand Palace, Indore',
+      location: 'Sheraton Grand Palace, Raipur',
       image:
         'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=85'
     },
@@ -245,7 +245,7 @@ const siteData = {
       category: 'celebrations',
       tabGroup: 'wedding',
       categoryLabel: 'Sangeet Night',
-      location: 'Super Corridor Arena, Indore',
+      location: 'Super Corridor Arena, Raipur',
       image:
         'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=85'
     }
@@ -254,18 +254,18 @@ const siteData = {
   testimonials: [
     {
       quote:
-        'Kesari Nandan Events managed our annual dealer conference in Indore flawlessly. The AV setup, custom stage design, and VIP hospitality were world-class. Our 300+ guests were thoroughly impressed from arrival to the closing gala.',
+        'Kesari Nandan Events managed our annual dealer conference in Raipur flawlessly. The AV setup, custom stage design, and VIP hospitality were world-class. Our 300+ guests were thoroughly impressed from arrival to the closing gala.',
       author: 'Rajesh Kumar',
-      role: 'CEO, Manufacturing Company, Indore',
+      role: 'CEO, Manufacturing Company, Raipur',
       event: 'Annual Dealer Conference',
       initials: 'RK',
       tabGroup: 'corporate'
     },
     {
       quote:
-        'We needed a high-profile product launch event in Indore on short notice. Their production team delivered everything — from venue coordination and LED video walls to multi-cam live streaming — perfectly on time and on budget.',
+        'We needed a high-profile product launch event in Raipur on short notice. Their production team delivered everything — from venue coordination and LED video walls to multi-cam live streaming — perfectly on time and on budget.',
       author: 'Priyanka Singh',
-      role: 'Marketing Head, Tech Company, Indore',
+      role: 'Marketing Head, Tech Company, Raipur',
       event: 'Brand Product Launch',
       initials: 'PS',
       tabGroup: 'corporate'
@@ -281,9 +281,9 @@ const siteData = {
     },
     {
       quote:
-        'We trusted Kesari Nandan Events with our royal wedding and sangeet in Indore. Every floral detail, special entry, and lighting cue felt like a dream. Their crew is warm, calm under pressure, and truly perfectionist.',
+        'We trusted Kesari Nandan Events with our royal wedding and sangeet in Raipur. Every floral detail, special entry, and lighting cue felt like a dream. Their crew is warm, calm under pressure, and truly perfectionist.',
       author: 'Priya & Arjun Sharma',
-      role: 'Indore, Madhya Pradesh',
+      role: 'Raipur, Chhattisgarh',
       event: 'Royal Garden Wedding',
       initials: 'PA',
       tabGroup: 'wedding'
@@ -292,12 +292,12 @@ const siteData = {
 
   faqs: [
     {
-      question: 'Which is the best corporate event planner in Indore?',
+      question: 'Which is the best corporate event planner in Raipur?',
       answer:
-        'Kesari Nandan Events is one of Indore’s premier full-service corporate and luxury event management companies, delivering product launches, annual conferences, award ceremonies, dealer meets, and large-scale corporate gatherings across Indore and Madhya Pradesh with an experienced in-house production crew.'
+        'Kesari Nandan Events is one of Chhattisgarh’s premier full-service corporate and luxury event management companies, delivering product launches, annual conferences, award ceremonies, dealer meets, and large-scale corporate gatherings across Chhattisgarh with an experienced in-house production crew.'
     },
     {
-      question: 'What types of corporate events do you manage in Indore?',
+      question: 'What types of corporate events do you manage in Raipur?',
       answer:
         'We manage the complete spectrum of corporate events including product launches, dealer & partner meets, annual conferences, award ceremonies, team building retreats, brand activations & roadshows, corporate gala dinners, and official political or institutional summits.'
     },
@@ -307,14 +307,14 @@ const siteData = {
         'Yes. Kesari Nandan Events provides concert-grade line-array sound systems, high-resolution LED video walls, intelligent stage lighting rigs, projectors, live-streaming production desks, and dedicated on-site technical crew with full backup equipment.'
     },
     {
-      question: 'How many guests can your team handle, and do you work outside Indore?',
+      question: 'How many guests can your team handle, and do you work outside Raipur?',
       answer:
-        'Our 210-member crew seamlessly handles everything from intimate 30-guest executive board dinners to 500–5,000+ attendee conferences and brand launches across Indore, Bhopal, Ujjain, Dewas, Pithampur, and major destinations across Madhya Pradesh.'
+        'Our 210-member crew seamlessly handles everything from intimate 30-guest executive board dinners to 500–5,000+ attendee conferences and brand launches across Raipur, Bhilai, Bilaspur, Durg, Korba, and major destinations across Chhattisgarh.'
     },
     {
       question: 'Do you also handle venue booking, catering, and corporate hospitality?',
       answer:
-        'Absolutely. We offer 360° turnkey execution — partnering with Indore’s top 5-star hotels and convention centres (Sayaji, Marriott, Sheraton Grand, Radisson Blu, Brilliant Convention Centre) to handle venue negotiation, multi-cuisine catering, VIP transfers, and guest desk management.'
+        'Absolutely. We offer 360° turnkey execution — partnering with Chhattisgarh’s top 5-star hotels and convention centres (Sayaji, Marriott, Sheraton Grand, Radisson Blu, Brilliant Convention Centre) to handle venue negotiation, multi-cuisine catering, VIP transfers, and guest desk management.'
     }
   ]
 };

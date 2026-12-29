@@ -97,7 +97,7 @@ app.post('/api/enquiries', (req, res) => {
 
   return res.status(201).json({
     success: true,
-    message: `Thank you, ${cleanName}! Our Indore event specialists will call you shortly.`,
+    message: `Thank you, ${cleanName}! Our Raipur event specialists will call you shortly.`,
     enquiry
   });
 });

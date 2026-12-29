@@ -1,7 +1,7 @@
 {
   "name": "kesari-nandan-events",
   "version": "1.0.0",
-  "description": "Kesari Nandan Events — Corporate & Luxury Event Management Website in Indore, MP",
+  "description": "Kesari Nandan Events — Corporate & Luxury Event Management Website in Raipur, MP",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
@@ -9,7 +9,7 @@
   },
   "keywords": [
     "kesari-nandan-events",
-    "corporate-events-indore",
+    "corporate-events-chhattisgarh",
     "event-management",
     "nodejs",
     "express"
