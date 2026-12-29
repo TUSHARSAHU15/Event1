@@ -3,7 +3,7 @@ const siteData = {
     name: 'Kesari Nandan Events',
     shortName: 'Kesari Nandan',
     tagline: 'Creating Unforgettable Moments',
-    location: 'Indore, Madhya Pradesh',
+    location: 'Chhattisgarh',
     phoneDisplay: '+91 98260 00000',
     phoneHref: '+919826000000',
     whatsappNumber: '919826000000',
@@ -20,11 +20,11 @@ const siteData = {
 
   hero: {
     scriptTitle: 'Creating Unforgettable Moments',
-    titlePrefix: "Indore's Premier",
-    titleHighlight: 'Corporate & Event Management',
+    titlePrefix: "Chhattisgarh's Finest",
+    titleHighlight: 'Event & Corporate Management',
     titleSuffix: 'Company',
     subtitle:
-      'Professional, precise, on-brand. Kesari Nandan Events delivers flawless corporate events in Indore & Madhya Pradesh — from dramatic product launches and award nights to large-scale conferences and luxury celebrations.',
+      'Professional, precise, on-brand. Kesari Nandan Events delivers flawless corporate events in Chhattisgarh — from dramatic product launches and award nights to large-scale conferences and luxury celebrations.',
     bgImage:
       'https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1920&q=85',
     primaryCta: 'Enquire Now',
