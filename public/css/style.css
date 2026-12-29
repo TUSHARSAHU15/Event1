@@ -258,6 +258,29 @@ section[data-section] {
   color: #120f0d;
 }
 
+.hero-ctas .hero-mode-btn-wedding {
+  background: rgba(232, 93, 26, 0.2);
+  border-color: rgba(232, 93, 26, 0.6);
+  color: #ffd0ab;
+}
+
+.hero-ctas .hero-mode-btn-wedding:hover {
+  background: rgba(232, 93, 26, 0.32);
+  border-color: #f6a05a;
+  color: #ffffff;
+}
+
+.hero-ctas .hero-mode-btn-wedding.active {
+  background: linear-gradient(135deg, var(--kesari) 0%, #f6a05a 100%);
+  color: #ffffff;
+  border-color: #ffb27a;
+  box-shadow: 0 10px 26px rgba(232, 93, 26, 0.4);
+}
+
+.hero-ctas .hero-mode-btn-wedding.active:hover {
+  color: #ffffff;
+}
+
 .btn-outline {
   background: transparent;
   color: var(--ink);
@@ -467,6 +490,35 @@ a.header-mode-tab {
 
 a.hero-mode-btn {
   text-decoration: none;
+}
+
+/* Wedding tab and hero button: orange shade like the logo */
+.header-mode-tab.tab-wedding {
+  color: #ffd0ab;
+}
+
+.header-mode-tab.tab-wedding:hover {
+  color: #ffb27a;
+}
+
+.header-mode-tab.tab-wedding.active {
+  background: linear-gradient(135deg, var(--kesari) 0%, #f6a05a 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(232, 93, 26, 0.4);
+}
+
+.site-header.scrolled .header-mode-tab.tab-wedding {
+  color: #c2551c;
+}
+
+.site-header.scrolled .header-mode-tab.tab-wedding:hover {
+  color: var(--kesari-dark);
+}
+
+.site-header.scrolled .header-mode-tab.tab-wedding.active {
+  background: linear-gradient(135deg, var(--kesari) 0%, #f6a05a 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(232, 93, 26, 0.3);
 }
 
 .header-mode-tab.active {
