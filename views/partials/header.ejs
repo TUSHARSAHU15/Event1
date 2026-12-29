@@ -38,7 +38,6 @@
     </nav>
 
     <div class="header-actions">
-      <% if (page !== 'wedding') { %>
       <!-- Top-Right 2-Tab Switcher (Corporate | Wedding) right next to Enquire Now -->
       <div class="header-mode-tabs" role="tablist" aria-label="Corporate or Wedding pages">
         <a
@@ -58,7 +57,6 @@
           Wedding
         </a>
       </div>
-      <% } %>
 
       <button type="button" class="btn btn-primary btn-sm open-enquiry-btn" data-service="<%= page === 'wedding' ? 'Wedding & Luxury Celebration' : 'Corporate Event' %>">
         Enquire Now <span aria-hidden="true">→</span>
@@ -75,7 +73,6 @@
   <!-- Mobile Navigation Drawer -->
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
     <div class="mobile-drawer-inner">
-      <% if (page !== 'wedding') { %>
       <div class="mobile-mode-tabs" role="tablist" aria-label="Mobile Corporate or Wedding pages">
         <a
           href="/corporate"
@@ -94,7 +91,6 @@
           Wedding
         </a>
       </div>
-      <% } %>
 
       <a href="<%= isHome ? '#home' : '/' %>" class="mobile-nav-link">Home</a>
 
