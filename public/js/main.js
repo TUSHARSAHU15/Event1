@@ -35,7 +35,7 @@
       mobileDrawer.setAttribute('aria-hidden', String(!isOpen));
     });
 
-    mobileDrawer.querySelectorAll('a, button').forEach((el) => {
+    mobileDrawer.querySelectorAll('a, .mobile-cta').forEach((el) => {
       el.addEventListener('click', closeMobileMenu);
     });
   }
@@ -43,7 +43,6 @@
   /* ------------------------------------------------------------------------
      2. Scroll Reveal & Animated Stats Counters
      ------------------------------------------------------------------------ */
-  const revealEls = document.querySelectorAll('.reveal');
   const revealObserver = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
@@ -53,10 +52,10 @@
         }
       });
     },
-    { threshold: 0.12, rootMargin: '0px 0px -30px 0px' }
+    { threshold: 0.1, rootMargin: '0px 0px -24px 0px' }
   );
 
-  revealEls.forEach((el) => revealObserver.observe(el));
+  document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
 
   const animateCounter = (el) => {
     const target = Number(el.dataset.target || 0);
@@ -97,18 +96,25 @@
      ------------------------------------------------------------------------ */
   const filterBtns = document.querySelectorAll('.filter-btn');
   const portfolioCards = document.querySelectorAll('.portfolio-card');
+  let activePortfolioFilter = 'all';
+
+  const syncPortfolioCards = (activeTab) => {
+    portfolioCards.forEach((card) => {
+      const belongsToTab = card.dataset.tabGroup === activeTab;
+      const matchesSubFilter =
+        activeTab === 'wedding' || activePortfolioFilter === 'all' || card.dataset.category === activePortfolioFilter;
+      const show = belongsToTab && matchesSubFilter;
+      card.classList.toggle('hidden', !show);
+      if (show) card.classList.add('visible');
+    });
+  };
 
   filterBtns.forEach((btn) => {
     btn.addEventListener('click', () => {
-      const selected = btn.dataset.filter;
+      activePortfolioFilter = btn.dataset.filter;
       filterBtns.forEach((b) => b.classList.remove('active'));
       btn.classList.add('active');
-
-      portfolioCards.forEach((card) => {
-        const match = selected === 'all' || card.dataset.category === selected;
-        card.classList.toggle('hidden', !match);
-        if (match) card.classList.add('visible');
-      });
+      syncPortfolioCards(currentTab);
     });
   });
 
@@ -156,48 +162,156 @@
   }
 
   /* ------------------------------------------------------------------------
-     4. Testimonials Carousel
+     4. Testimonials Carousel (Filtered by Active Tab)
      ------------------------------------------------------------------------ */
   const track = document.getElementById('testimonialTrack');
-  const dots = document.querySelectorAll('.slider-dot');
+  const dotsWrap = document.getElementById('testimonialDots');
   const prevBtn = document.getElementById('prevTestimonial');
   const nextBtn = document.getElementById('nextTestimonial');
   const sliderBox = document.getElementById('testimonialSlider');
+  const allSlides = [...document.querySelectorAll('.testimonial-slide')];
 
   let currentSlide = 0;
-  const totalSlides = dots.length;
+  let visibleSlideCount = 0;
   let sliderTimer = null;
-
-  const goToSlide = (idx) => {
-    if (!track || !totalSlides) return;
-    currentSlide = (idx + totalSlides) % totalSlides;
-    track.style.transform = `translateX(-${currentSlide * 100}%)`;
-    dots.forEach((dot, i) => dot.classList.toggle('active', i === currentSlide));
-  };
-
-  const startAutoSlide = () => {
-    stopAutoSlide();
-    sliderTimer = setInterval(() => goToSlide(currentSlide + 1), 6000);
-  };
 
   const stopAutoSlide = () => {
     if (sliderTimer) clearInterval(sliderTimer);
   };
 
+  const goToSlide = (idx) => {
+    if (!track || !visibleSlideCount) return;
+    currentSlide = (idx + visibleSlideCount) % visibleSlideCount;
+    track.style.transform = `translateX(-${currentSlide * 100}%)`;
+    if (dotsWrap) {
+      dotsWrap.querySelectorAll('.slider-dot').forEach((dot, i) => {
+        dot.classList.toggle('active', i === currentSlide);
+      });
+    }
+  };
+
+  const startAutoSlide = () => {
+    stopAutoSlide();
+    if (visibleSlideCount > 1) {
+      sliderTimer = setInterval(() => goToSlide(currentSlide + 1), 6000);
+    }
+  };
+
+  const syncTestimonials = (activeTab) => {
+    let count = 0;
+    allSlides.forEach((slide) => {
+      const match = slide.dataset.tabGroup === activeTab;
+      slide.hidden = !match;
+      slide.style.display = match ? '' : 'none';
+      if (match) count += 1;
+    });
+    visibleSlideCount = count;
+    currentSlide = 0;
+
+    if (prevBtn) prevBtn.style.visibility = count > 1 ? 'visible' : 'hidden';
+    if (nextBtn) nextBtn.style.visibility = count > 1 ? 'visible' : 'hidden';
+
+    if (dotsWrap) {
+      dotsWrap.innerHTML = '';
+      if (count > 1) {
+        for (let i = 0; i < count; i += 1) {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `slider-dot${i === 0 ? ' active' : ''}`;
+          btn.setAttribute('aria-label', `Go to testimonial ${i + 1}`);
+          btn.addEventListener('click', () => goToSlide(i));
+          dotsWrap.appendChild(btn);
+        }
+      }
+    }
+
+    goToSlide(0);
+    startAutoSlide();
+  };
+
   if (prevBtn) prevBtn.addEventListener('click', () => goToSlide(currentSlide - 1));
   if (nextBtn) nextBtn.addEventListener('click', () => goToSlide(currentSlide + 1));
-  dots.forEach((dot) => {
-    dot.addEventListener('click', () => goToSlide(Number(dot.dataset.index)));
-  });
-
   if (sliderBox) {
     sliderBox.addEventListener('mouseenter', stopAutoSlide);
     sliderBox.addEventListener('mouseleave', startAutoSlide);
-    startAutoSlide();
   }
 
   /* ------------------------------------------------------------------------
-     5. FAQ Accordion
+     5. Top-Right 2-Tab Content Divider (Corporate | Wedding)
+     ------------------------------------------------------------------------ */
+  let currentTab = document.body.dataset.activeTab === 'wedding' ? 'wedding' : 'corporate';
+  const scopedElements = document.querySelectorAll('[data-tab-scope]');
+  const tabSwitchers = document.querySelectorAll('[data-switch-tab]');
+  const heroSecondaryCta = document.getElementById('heroSecondaryCta');
+  const quickEventType = document.getElementById('quickEventType');
+
+  const applyContentTab = (targetTab, { scrollToSection = false, updateUrl = false } = {}) => {
+    const normalized = targetTab === 'wedding' ? 'wedding' : 'corporate';
+    currentTab = normalized;
+    document.body.dataset.activeTab = normalized;
+
+    scopedElements.forEach((el) => {
+      const match = el.dataset.tabScope === normalized;
+      el.hidden = !match;
+      if (match) {
+        el.querySelectorAll('.reveal').forEach((r) => r.classList.add('visible'));
+      }
+    });
+
+    tabSwitchers.forEach((el) => {
+      if (el.classList.contains('header-mode-tab')) {
+        const match = el.dataset.switchTab === normalized;
+        el.classList.toggle('active', match);
+        el.setAttribute('aria-selected', String(match));
+      }
+    });
+
+    if (heroSecondaryCta) {
+      heroSecondaryCta.setAttribute('href', normalized === 'wedding' ? '#celebrations' : '#solutions');
+    }
+
+    if (quickEventType) {
+      quickEventType.value =
+        normalized === 'wedding' ? 'Wedding & Luxury Celebration' : 'Product Launch Events';
+    }
+
+    activePortfolioFilter = 'all';
+    filterBtns.forEach((b, i) => b.classList.toggle('active', i === 0));
+    syncPortfolioCards(normalized);
+    syncTestimonials(normalized);
+
+    if (updateUrl && window.history && window.history.replaceState) {
+      const nextUrl = normalized === 'wedding' ? '/?tab=wedding' : '/';
+      window.history.replaceState({ tab: normalized }, '', nextUrl);
+    }
+
+    if (scrollToSection && window.scrollY > 120) {
+      const destId = normalized === 'wedding' ? 'celebrations' : 'solutions';
+      const destEl = document.getElementById(destId);
+      if (destEl) {
+        destEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+  };
+
+  tabSwitchers.forEach((el) => {
+    el.addEventListener('click', (e) => {
+      const targetTab = el.dataset.switchTab;
+      if (el.classList.contains('header-mode-tab')) {
+        e.preventDefault();
+        applyContentTab(targetTab, { scrollToSection: true, updateUrl: true });
+      } else {
+        // Footer / anchor link: switch tab without overriding the anchor jump
+        applyContentTab(targetTab, { scrollToSection: false, updateUrl: true });
+      }
+    });
+  });
+
+  // Apply initial tab on load (no auto-scroll)
+  applyContentTab(currentTab, { scrollToSection: false, updateUrl: false });
+
+  /* ------------------------------------------------------------------------
+     6. FAQ Accordion
      ------------------------------------------------------------------------ */
   const faqItems = document.querySelectorAll('.faq-item');
   faqItems.forEach((item) => {
@@ -218,7 +332,7 @@
   });
 
   /* ------------------------------------------------------------------------
-     6. Enquiry Modal & Node Backend Form Submission
+     7. Enquiry Modal & Node Backend Form Submission
      ------------------------------------------------------------------------ */
   const enquiryModal = document.getElementById('enquiryModal');
   const closeModalBtn = document.getElementById('closeEnquiryModal');
@@ -236,9 +350,13 @@
 
   const openEnquiryModal = (serviceName) => {
     if (!enquiryModal) return;
-    if (modalServiceSelect && serviceName) {
+    const defaultService =
+      currentTab === 'wedding' ? 'Wedding & Luxury Celebration' : 'Corporate Event';
+    const resolved = serviceName && serviceName !== 'Corporate Event' ? serviceName : defaultService;
+
+    if (modalServiceSelect) {
       const opts = [...modalServiceSelect.options];
-      const match = opts.find((o) => o.value.toLowerCase() === serviceName.toLowerCase());
+      const match = opts.find((o) => o.value.toLowerCase() === resolved.toLowerCase());
       if (match) modalServiceSelect.value = match.value;
     }
     enquiryModal.classList.add('open');

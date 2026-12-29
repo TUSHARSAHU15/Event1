@@ -152,6 +152,7 @@ const siteData = {
     {
       title: 'Tech Summit & Product Launch',
       category: 'corporate',
+      tabGroup: 'corporate',
       categoryLabel: 'Product Launch',
       location: 'Brilliant Convention Centre, Indore',
       image:
@@ -160,6 +161,7 @@ const siteData = {
     {
       title: 'Annual Leadership Conference',
       category: 'conferences',
+      tabGroup: 'corporate',
       categoryLabel: 'Annual Conference',
       location: 'Indore Marriott Hotel',
       image:
@@ -168,6 +170,7 @@ const siteData = {
     {
       title: 'Excellence Award Night Gala',
       category: 'conferences',
+      tabGroup: 'corporate',
       categoryLabel: 'Award Ceremony',
       location: 'Sayaji Hotel, Indore',
       image:
@@ -176,6 +179,7 @@ const siteData = {
     {
       title: 'Executive Dealer Meet & Dinner',
       category: 'corporate',
+      tabGroup: 'corporate',
       categoryLabel: 'Dealer Meet',
       location: 'Radisson Blu, Indore',
       image:
@@ -184,6 +188,7 @@ const siteData = {
     {
       title: 'Royal Heritage Wedding Gala',
       category: 'celebrations',
+      tabGroup: 'wedding',
       categoryLabel: 'Luxury Wedding',
       location: 'Sheraton Grand Palace, Indore',
       image:
@@ -192,6 +197,7 @@ const siteData = {
     {
       title: 'Corporate Gala & Live Concert',
       category: 'celebrations',
+      tabGroup: 'wedding',
       categoryLabel: 'Corporate Gala',
       location: 'Super Corridor Arena, Indore',
       image:
@@ -206,7 +212,8 @@ const siteData = {
       author: 'Rajesh Kumar',
       role: 'CEO, Manufacturing Company, Indore',
       event: 'Annual Dealer Conference',
-      initials: 'RK'
+      initials: 'RK',
+      tabGroup: 'corporate'
     },
     {
       quote:
@@ -214,7 +221,8 @@ const siteData = {
       author: 'Priyanka Singh',
       role: 'Marketing Head, Tech Company, Indore',
       event: 'Brand Product Launch',
-      initials: 'PS'
+      initials: 'PS',
+      tabGroup: 'corporate'
     },
     {
       quote:
@@ -222,7 +230,8 @@ const siteData = {
       author: 'Vikram Malhotra',
       role: 'Regional Director, Pharma Enterprise, MP',
       event: 'Annual Award Ceremony',
-      initials: 'VM'
+      initials: 'VM',
+      tabGroup: 'corporate'
     },
     {
       quote:
@@ -230,7 +239,8 @@ const siteData = {
       author: 'Priya & Arjun Sharma',
       role: 'Indore, Madhya Pradesh',
       event: 'Royal Garden Wedding',
-      initials: 'PA'
+      initials: 'PA',
+      tabGroup: 'wedding'
     }
   ],
 

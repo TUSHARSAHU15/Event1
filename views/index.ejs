@@ -17,8 +17,8 @@
   />
   <link rel="stylesheet" href="/css/style.css" />
 </head>
-<body>
-  <%- include('partials/header', { site }) %>
+<body data-active-tab="<%= activeTab %>">
+  <%- include('partials/header', { site, activeTab }) %>
 
   <main>
     <!-- =====================================================
@@ -47,7 +47,7 @@
           <button type="button" class="btn btn-hero-white open-enquiry-btn" data-service="Corporate Event">
             <%= site.hero.primaryCta %> <span class="arrow" aria-hidden="true">→</span>
           </button>
-          <a href="#solutions" class="btn btn-hero-ghost">
+          <a href="#solutions" class="btn btn-hero-ghost" id="heroSecondaryCta">
             <%= site.hero.secondaryCta %>
           </a>
         </div>
@@ -108,7 +108,7 @@
             <div class="pill-form-grid">
               <input type="text" name="name" placeholder="Full Name *" required aria-label="Full Name" />
               <input type="tel" name="phone" placeholder="Mobile Number *" required aria-label="Mobile Number" />
-              <select name="eventType" aria-label="Event Type">
+              <select name="eventType" id="quickEventType" aria-label="Event Type">
                 <option value="Product Launch Events">Product Launch Event</option>
                 <option value="Annual Conferences">Annual Conference</option>
                 <option value="Award Ceremonies">Award Ceremony</option>
@@ -142,9 +142,9 @@
     </section>
 
     <!-- =====================================================
-         COMPLETE CORPORATE EVENT SOLUTIONS — Darbar Content + Ansh Elevated Cards
+         COMPLETE CORPORATE EVENT SOLUTIONS — Corporate Tab
          ===================================================== -->
-    <section class="solutions-section" id="solutions">
+    <section class="solutions-section" id="solutions" data-tab-scope="corporate">
       <div class="container">
         <div class="section-header center reveal">
           <p class="script-eyebrow">We'll Get Everything Done</p>
@@ -213,9 +213,9 @@
     </section>
 
     <!-- =====================================================
-         BRAND EXCELLENCE — Darbar Capabilities + Ansh Split Editorial
+         BRAND EXCELLENCE — Corporate Tab
          ===================================================== -->
-    <section class="split-section" id="excellence">
+    <section class="split-section" id="excellence" data-tab-scope="corporate">
       <div class="container">
         <div class="split-grid">
           <div class="split-media reveal">
@@ -260,7 +260,7 @@
     </section>
 
     <!-- =====================================================
-         WEDDINGS, CONCERTS & GRAND CELEBRATIONS — Full-Service Block
+         WEDDINGS, CONCERTS & GRAND CELEBRATIONS
          ===================================================== -->
     <section class="split-section alt-bg" id="celebrations">
       <div class="container">
@@ -302,7 +302,7 @@
     </section>
 
     <!-- =====================================================
-         WHAT WE'VE DONE BEFORE — Portfolio Gallery + Filters
+         WHAT WE'VE DONE BEFORE — Portfolio Gallery (Divided by Tab)
          ===================================================== -->
     <section class="portfolio-section" id="portfolio">
       <div class="container">
@@ -314,11 +314,10 @@
           </p>
         </div>
 
-        <div class="portfolio-filters reveal" role="tablist" aria-label="Filter Portfolio">
+        <div class="portfolio-filters reveal" role="tablist" aria-label="Filter Portfolio" data-tab-scope="corporate">
           <button type="button" class="filter-btn active" data-filter="all">All Events</button>
           <button type="button" class="filter-btn" data-filter="corporate">Launches &amp; Meets</button>
           <button type="button" class="filter-btn" data-filter="conferences">Conferences &amp; Awards</button>
-          <button type="button" class="filter-btn" data-filter="celebrations">Galas &amp; Celebrations</button>
         </div>
 
         <div class="portfolio-grid">
@@ -326,6 +325,7 @@
             <figure
               class="portfolio-card reveal"
               data-category="<%= item.category %>"
+              data-tab-group="<%= item.tabGroup %>"
               data-title="<%= item.title %>"
               data-badge="<%= item.categoryLabel %>"
               data-location="<%= item.location %>"
@@ -347,7 +347,7 @@
     </section>
 
     <!-- =====================================================
-         TESTIMONIALS — Ansh Slider + Darbar Corporate Reviews
+         TESTIMONIALS — Original Reviews Divided by Tab
          ===================================================== -->
     <section class="testimonials-section" id="testimonials">
       <div class="container">
@@ -362,7 +362,7 @@
           <div class="testimonial-viewport">
             <div class="testimonial-track" id="testimonialTrack">
               <% site.testimonials.forEach(function(t) { %>
-                <article class="testimonial-slide">
+                <article class="testimonial-slide" data-tab-group="<%= t.tabGroup %>">
                   <div class="testimonial-card">
                     <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
                     <p class="testimonial-quote">“<%= t.quote %>”</p>
@@ -383,23 +383,14 @@
           <button type="button" class="slider-arrow next" id="nextTestimonial" aria-label="Next testimonial">›</button>
         </div>
 
-        <div class="slider-dots" id="testimonialDots" role="tablist" aria-label="Choose testimonial">
-          <% site.testimonials.forEach(function(t, idx) { %>
-            <button
-              type="button"
-              class="slider-dot <%= idx === 0 ? 'active' : '' %>"
-              data-index="<%= idx %>"
-              aria-label="Go to testimonial <%= idx + 1 %>"
-            ></button>
-          <% }); %>
-        </div>
+        <div class="slider-dots" id="testimonialDots" role="tablist" aria-label="Choose testimonial"></div>
       </div>
     </section>
 
     <!-- =====================================================
-         CORPORATE EVENT FAQs — Darbar SEO Content + Accordion
+         CORPORATE EVENT FAQs — Corporate Tab
          ===================================================== -->
-    <section class="faq-section" id="faqs">
+    <section class="faq-section" id="faqs" data-tab-scope="corporate">
       <div class="container">
         <div class="section-header center reveal">
           <p class="script-eyebrow">Answers You Need</p>

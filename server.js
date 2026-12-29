@@ -35,9 +35,18 @@ function saveEnquiry(entry) {
   return entry;
 }
 
-// Primary page route
+// Primary page routes
 app.get('/', (req, res) => {
-  res.render('index', { site: siteData });
+  const activeTab = req.query.tab === 'wedding' ? 'wedding' : 'corporate';
+  res.render('index', { site: siteData, activeTab });
+});
+
+app.get('/corporate', (req, res) => {
+  res.render('index', { site: siteData, activeTab: 'corporate' });
+});
+
+app.get('/wedding', (req, res) => {
+  res.render('index', { site: siteData, activeTab: 'wedding' });
 });
 
 // JSON API: site services metadata
@@ -93,7 +102,7 @@ app.post('/api/enquiries', (req, res) => {
   });
 });
 
-// JSON API: list submitted enquiries (useful for quick verification/admin)
+// JSON API: list submitted enquiries
 app.get('/api/enquiries', (req, res) => {
   const enquiries = readEnquiries();
   res.json({ count: enquiries.length, enquiries });
