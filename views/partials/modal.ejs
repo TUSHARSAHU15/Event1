@@ -29,8 +29,10 @@
             <% site.corporateSolutions.forEach(function(item) { %>
               <option value="<%= item.title %>"><%= item.title %></option>
             <% }); %>
+            <% if (page !== 'corporate') { %>
             <option value="Wedding & Luxury Celebration">Wedding &amp; Luxury Celebration</option>
             <option value="Concert & Live Production">Concert &amp; Live Production</option>
+            <% } %>
           </select>
         </div>
         <div class="form-field">

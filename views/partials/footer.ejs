@@ -7,7 +7,7 @@
           <img src="<%= site.brand.logo %>" alt="<%= site.brand.name %>" class="footer-logo-img" />
         </a>
         <p class="footer-about">
-          Crafting unforgettable corporate events, product launches, award nights, and grand celebrations across Indore and Madhya Pradesh with precision, elegance, and an in-house 210+ production crew.
+          <%= fCorp ? 'Crafting unforgettable corporate events, product launches, award nights, dealer meets and conferences across Chhattisgarh with precision, elegance, and an in-house 210+ production crew.' : fWed ? 'Crafting unforgettable weddings, sangeet nights, receptions and grand celebrations with precision, elegance, and an in-house 210+ production crew.' : 'Crafting unforgettable corporate events, product launches, award nights, and grand celebrations across Chhattisgarh with precision, elegance, and an in-house 210+ production crew.' %>
         </p>
         <div class="footer-socials">
           <a href="<%= site.brand.social.instagram %>" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-pill">
@@ -28,7 +28,9 @@
           <li><a href="<%= fHome ? '#home' : '/' %>">Home</a></li>
           <li><a href="<%= fCorp ? '#solutions' : '/corporate#solutions' %>">Corporate Solutions</a></li>
           <li><a href="<%= fCorp ? '#excellence' : '/corporate#excellence' %>">AV &amp; Production</a></li>
+          <% if (!fCorp) { %>
           <li><a href="<%= fWed ? '#celebrations' : '/wedding#celebrations' %>">Weddings &amp; Galas</a></li>
+          <% } %>
           <li><a href="<%= fHome ? '/corporate#portfolio' : '#portfolio' %>">Our Portfolio</a></li>
           <li><a href="<%= fCorp ? '#faqs' : '/corporate#faqs' %>">Corporate FAQs</a></li>
           <li><a href="<%= fHome ? '/corporate#contact' : '#contact' %>">Contact Us</a></li>
@@ -75,7 +77,7 @@
 
     <div class="footer-bottom">
       <p>© <%= site.brand.year %> <strong><%= site.brand.name %></strong>. All Rights Reserved.</p>
-      <p class="footer-bottom-right">Corporate &amp; Luxury Event Management • Indore, Madhya Pradesh</p>
+      <p class="footer-bottom-right">Corporate &amp; Luxury Event Management • Chhattisgarh</p>
     </div>
   </div>
 </footer>
