@@ -31,6 +31,19 @@ const siteData = {
     secondaryCta: 'Explore Solutions'
   },
 
+  weddingHero: {
+    scriptTitle: 'Creating Unforgettable Moments',
+    titlePrefix: "Chhattisgarh's Finest",
+    titleHighlight: 'Wedding & Celebration',
+    titleSuffix: 'Planners',
+    subtitle:
+      'Timeless decor, royal venues, and flawless execution. Kesari Nandan Events turns every wedding function into a memory your family will cherish — from Haldi and Mehndi to the grand Reception.',
+    bgImage:
+      'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1920&q=85',
+    primaryCta: 'Enquire Now',
+    secondaryCta: 'Explore Solutions'
+  },
+
   venues: [
     { name: 'Sayaji Hotel', city: 'Indore' },
     { name: 'Indore Marriott', city: 'Vijay Nagar' },
@@ -147,6 +160,39 @@ const siteData = {
       { name: 'Anchors, DJs & Artists', desc: 'Live bands, MCs & celebrity management' }
     ]
   },
+
+  weddingFunctions: [
+    {
+      name: 'Roka & Engagement',
+      desc: 'Warm family gatherings with elegant ring ceremony decor, floral stage and attentive hospitality.',
+      icon: 'rings'
+    },
+    {
+      name: 'Haldi Ceremony',
+      desc: 'Marigold decor, floral swings, dhol beats and bright candid moments in the morning sun.',
+      icon: 'sun'
+    },
+    {
+      name: 'Mehndi Night',
+      desc: 'Colourful bohemian setups, henna artists, live folk music and pretty photo corners.',
+      icon: 'henna'
+    },
+    {
+      name: 'Sangeet Night',
+      desc: 'Concert-grade stage, choreographed lighting and DJ nights that fill the dance floor.',
+      icon: 'music'
+    },
+    {
+      name: 'Wedding Ceremony',
+      desc: 'Royal mandap, floral entrance, sacred rituals and cinema-grade photography and film.',
+      icon: 'mandap'
+    },
+    {
+      name: 'Reception',
+      desc: 'Grand stage, gourmet dining, live entertainment and a glowing send-off for the couple.',
+      icon: 'sparkle'
+    }
+  ],
 
   portfolio: [
     {

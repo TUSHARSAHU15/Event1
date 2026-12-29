@@ -2188,3 +2188,344 @@ a.contact-info-item:hover {
     padding: 28px 20px 24px;
   }
 }
+
+/* ==========================================================================
+   Wedding Page Theme — Rose Gold Glow & Aesthetic
+   ========================================================================== */
+body[data-page="wedding"] {
+  --kesari: #d9618a;
+  --kesari-dark: #b03f68;
+  --kesari-soft: rgba(217, 97, 138, 0.12);
+  --gold: #d9a25f;
+  --gold-light: #f3d9a4;
+  --gold-soft: rgba(217, 162, 95, 0.18);
+  --wed-rose: #d9618a;
+  --wed-rose-deep: #a63c66;
+  --wed-wine: #4a1730;
+  --wed-champagne: #f2cf8f;
+  --wed-blush: #fff1ec;
+  --shadow-card-hover: 0 22px 54px rgba(217, 97, 138, 0.2);
+  --shadow-btn: 0 10px 26px rgba(217, 97, 138, 0.38);
+}
+
+body[data-page="wedding"] .hero-overlay {
+  background:
+    radial-gradient(circle at 50% 32%, rgba(36, 10, 22, 0.86) 0%, rgba(58, 18, 36, 0.82) 48%, rgba(30, 10, 20, 0.95) 100%);
+}
+
+body[data-page="wedding"] .hero-glow {
+  width: min(760px, 92vw);
+  height: 420px;
+  background:
+    radial-gradient(ellipse at 38% 45%, rgba(217, 97, 138, 0.5) 0%, transparent 62%),
+    radial-gradient(ellipse at 62% 55%, rgba(242, 207, 143, 0.42) 0%, transparent 64%);
+  filter: blur(6px);
+  animation: weddingGlowPulse 5.5s ease-in-out infinite;
+}
+
+body[data-page="wedding"] .hero-script {
+  color: #ffe3c4;
+  text-shadow: 0 0 22px rgba(242, 207, 143, 0.55);
+}
+
+body[data-page="wedding"] .hero-title .highlight {
+  filter: drop-shadow(0 0 18px rgba(217, 97, 138, 0.45));
+}
+
+body[data-page="wedding"] .hero-logo {
+  filter: drop-shadow(0 0 28px rgba(242, 207, 143, 0.45));
+}
+
+body[data-page="wedding"] .hero-trust-strip {
+  border-color: rgba(242, 207, 143, 0.45);
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 26px rgba(217, 97, 138, 0.22);
+}
+
+body[data-page="wedding"] .venues-section {
+  background: linear-gradient(180deg, #ffffff 0%, #fff4f0 100%);
+}
+
+body[data-page="wedding"] .venue-pill {
+  background: linear-gradient(135deg, #ffffff 0%, #fff4ef 100%);
+  border-color: rgba(217, 97, 138, 0.2);
+}
+
+body[data-page="wedding"] .venue-pill:hover {
+  border-color: rgba(217, 97, 138, 0.6);
+  box-shadow: 0 0 24px rgba(217, 97, 138, 0.28);
+}
+
+body[data-page="wedding"] .venue-diamond {
+  color: var(--wed-rose);
+}
+
+body[data-page="wedding"] .quick-enquiry-section {
+  background:
+    radial-gradient(circle at 10% 12%, rgba(255, 196, 210, 0.5), transparent 42%),
+    radial-gradient(circle at 90% 88%, rgba(242, 207, 143, 0.5), transparent 45%),
+    linear-gradient(180deg, #fff8f5 0%, #fdeeea 100%);
+}
+
+body[data-page="wedding"] .quick-enquiry-box {
+  background: linear-gradient(150deg, #ffffff 0%, #fff6f2 60%, #ffece7 100%);
+  border: 1px solid rgba(217, 97, 138, 0.28);
+  box-shadow:
+    0 20px 60px rgba(217, 97, 138, 0.2),
+    0 0 46px rgba(242, 207, 143, 0.45);
+}
+
+body[data-page="wedding"] .pill-form input:focus,
+body[data-page="wedding"] .pill-form select:focus {
+  border-color: var(--wed-rose);
+  box-shadow: 0 0 0 4px rgba(217, 97, 138, 0.14);
+}
+
+body[data-page="wedding"] .stats-section {
+  background: linear-gradient(180deg, #fdeeea 0%, #fdeeea 48%, #fff9f6 48%, #fff9f6 100%);
+}
+
+body[data-page="wedding"] .stats-banner {
+  box-shadow:
+    0 22px 60px rgba(217, 97, 138, 0.28),
+    0 0 0 1px rgba(242, 207, 143, 0.35);
+}
+
+body[data-page="wedding"] .split-section {
+  background:
+    radial-gradient(circle at 92% 8%, rgba(255, 196, 210, 0.42), transparent 38%),
+    linear-gradient(180deg, #fff9f6 0%, #fff2ee 100%);
+}
+
+body[data-page="wedding"] .split-section.alt-bg {
+  background:
+    radial-gradient(circle at 8% 10%, rgba(242, 207, 143, 0.42), transparent 40%),
+    linear-gradient(180deg, #fff4ef 0%, #ffece7 100%);
+}
+
+body[data-page="wedding"] .rounded-photo-frame {
+  box-shadow:
+    0 24px 64px rgba(217, 97, 138, 0.3),
+    0 0 40px rgba(242, 207, 143, 0.45);
+  border: 1px solid rgba(242, 207, 143, 0.5);
+}
+
+body[data-page="wedding"] .mini-service-pill {
+  background: linear-gradient(135deg, #ffffff 0%, #fff3ee 100%);
+  border: 1px solid rgba(217, 97, 138, 0.22);
+  box-shadow: 0 8px 22px rgba(217, 97, 138, 0.1);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+body[data-page="wedding"] .mini-service-pill:hover {
+  transform: translateY(-3px);
+  border-color: rgba(217, 97, 138, 0.55);
+  box-shadow: 0 14px 34px rgba(217, 97, 138, 0.26), 0 0 22px rgba(242, 207, 143, 0.45);
+}
+
+body[data-page="wedding"] .mini-service-pill strong {
+  color: var(--wed-wine);
+}
+
+body[data-page="wedding"] .portfolio-section {
+  background: linear-gradient(180deg, #fff9f6 0%, #ffffff 100%);
+}
+
+body[data-page="wedding"] .portfolio-card {
+  border: 1px solid rgba(217, 97, 138, 0.25);
+  box-shadow: 0 16px 40px rgba(217, 97, 138, 0.18);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+body[data-page="wedding"] .portfolio-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 60px rgba(217, 97, 138, 0.36), 0 0 34px rgba(242, 207, 143, 0.5);
+}
+
+body[data-page="wedding"] .portfolio-tag {
+  background: linear-gradient(135deg, var(--wed-rose) 0%, #e8a07c 100%);
+}
+
+body[data-page="wedding"] .testimonials-section {
+  background:
+    radial-gradient(circle at 88% 12%, rgba(242, 207, 143, 0.45), transparent 42%),
+    linear-gradient(180deg, #fff2ee 0%, #ffeae5 100%);
+}
+
+body[data-page="wedding"] .testimonial-card {
+  background: linear-gradient(160deg, #ffffff 0%, #fff6f2 65%, #ffeae5 100%);
+  border: 1px solid rgba(217, 97, 138, 0.25);
+  box-shadow: 0 20px 56px rgba(217, 97, 138, 0.2), 0 0 42px rgba(242, 207, 143, 0.4);
+}
+
+body[data-page="wedding"] .author-avatar {
+  background: linear-gradient(135deg, var(--wed-rose) 0%, var(--wed-champagne) 100%);
+}
+
+body[data-page="wedding"] .contact-section {
+  background:
+    radial-gradient(circle at 12% 10%, rgba(255, 196, 210, 0.45), transparent 40%),
+    linear-gradient(180deg, #ffeae5 0%, #fff6f2 100%);
+}
+
+body[data-page="wedding"] .contact-card {
+  border: 1px solid rgba(217, 97, 138, 0.28);
+  box-shadow:
+    0 24px 68px rgba(217, 97, 138, 0.26),
+    0 0 46px rgba(242, 207, 143, 0.45);
+}
+
+body[data-page="wedding"] .site-footer {
+  background-image: linear-gradient(160deg, #2a0d1b 0%, #170711 100%);
+}
+
+body[data-page="wedding"] .script-eyebrow.gold {
+  color: var(--wed-champagne);
+}
+
+/* Wedding Functions Section */
+.wedding-functions-section {
+  position: relative;
+  padding: 96px 0;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 14% 10%, rgba(255, 196, 210, 0.55), transparent 40%),
+    radial-gradient(circle at 86% 88%, rgba(242, 207, 143, 0.55), transparent 42%),
+    linear-gradient(180deg, #fff9f6 0%, #fff0eb 100%);
+}
+
+.wedding-functions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.wedding-function-card {
+  position: relative;
+  overflow: hidden;
+  padding: 36px 26px 32px;
+  text-align: center;
+  border-radius: 24px;
+  background: linear-gradient(160deg, #ffffff 0%, #fff4ef 55%, #ffe6e2 100%);
+  border: 1px solid rgba(217, 97, 138, 0.24);
+  box-shadow: 0 16px 44px rgba(217, 97, 138, 0.14);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.wedding-function-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(217, 97, 138, 0.6);
+  box-shadow:
+    0 26px 64px rgba(217, 97, 138, 0.3),
+    0 0 38px rgba(242, 207, 143, 0.6);
+}
+
+.wedding-function-glow {
+  position: absolute;
+  top: -64px;
+  right: -64px;
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(242, 207, 143, 0.9) 0%, rgba(217, 97, 138, 0.4) 45%, transparent 72%);
+  filter: blur(6px);
+  opacity: 0.8;
+  pointer-events: none;
+  animation: weddingFloatGlow 6s ease-in-out infinite;
+}
+
+.wedding-function-icon {
+  position: relative;
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  background: linear-gradient(135deg, #d9618a 0%, #f2cf8f 100%);
+  box-shadow:
+    0 0 26px rgba(217, 97, 138, 0.55),
+    0 0 48px rgba(242, 207, 143, 0.45);
+}
+
+.wedding-function-icon svg {
+  width: 30px;
+  height: 30px;
+}
+
+.wedding-function-step {
+  display: block;
+  font-family: var(--font-script);
+  font-size: 1.5rem;
+  color: var(--wed-rose-deep);
+  line-height: 1.1;
+  margin-bottom: 2px;
+}
+
+.wedding-function-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--wed-wine);
+  margin-bottom: 8px;
+}
+
+.wedding-function-card p {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: #7c5a66;
+}
+
+body[data-page="wedding"] .btn-primary {
+  background: linear-gradient(135deg, var(--wed-rose-deep) 0%, #d9618a 100%);
+}
+
+body[data-page="wedding"] .btn-primary:hover {
+  background: linear-gradient(135deg, #8f2f56 0%, var(--wed-rose) 100%);
+  box-shadow: 0 14px 32px rgba(217, 97, 138, 0.45);
+}
+
+@keyframes weddingGlowPulse {
+  0%,
+  100% {
+    opacity: 0.72;
+    transform: translateX(-50%) scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: translateX(-50%) scale(1.08);
+  }
+}
+
+@keyframes weddingFloatGlow {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.65;
+  }
+  50% {
+    transform: translate(-10px, 12px) scale(1.14);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 960px) {
+  .wedding-functions-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 620px) {
+  .wedding-functions-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-page="wedding"] .hero-glow,
+  .wedding-function-glow {
+    animation: none;
+  }
+}
