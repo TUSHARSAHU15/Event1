@@ -129,21 +129,21 @@
         <p class="hero-subtitle reveal"><%= hero.subtitle %></p>
 
         <div class="hero-ctas reveal">
-          <button type="button" class="btn btn-hero-white open-enquiry-btn" data-service="Corporate Event">
-            <%= hero.primaryCta %> <span class="arrow" aria-hidden="true">→</span>
-          </button>
-          <a
-            href="/corporate"
-            class="btn btn-hero-ghost hero-mode-btn <%= activeTab === 'corporate' ? 'active' : '' %>"
-          >
-            Corporate
-          </a>
           <a
             href="/wedding"
             class="btn btn-hero-ghost hero-mode-btn hero-mode-btn-wedding <%= activeTab === 'wedding' ? 'active' : '' %>"
           >
             Wedding
           </a>
+          <a
+            href="/corporate"
+            class="btn btn-hero-ghost hero-mode-btn <%= activeTab === 'corporate' ? 'active' : '' %>"
+          >
+            Corporate
+          </a>
+          <button type="button" class="btn btn-hero-white open-enquiry-btn" data-service="Corporate Event">
+            <%= hero.primaryCta %> <span class="arrow" aria-hidden="true">→</span>
+          </button>
         </div>
 
         <div class="hero-trust-strip reveal">
