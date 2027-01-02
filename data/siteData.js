@@ -21,7 +21,7 @@ const siteData = {
   hero: {
     scriptTitle: 'Creating Unforgettable Moments',
     titlePrefix: "Chhattisgarh's Finest",
-    titleHighlight: 'Event & Corporate Management',
+    titleHighlight: 'Celebration & Corporate Branding',
     titleSuffix: 'Company',
     subtitle:
       'Professional, precise, on-brand. Kesari Nandan Events delivers flawless corporate events in Chhattisgarh — from dramatic product launches and award nights to large-scale conferences and luxury celebrations.',
