@@ -45,14 +45,16 @@ const siteData = {
   },
 
   venues: [
-    { name: 'Sayaji Hotel', city: 'Raipur' },
-    { name: 'Raipur Marriott', city: 'Raipur' },
-    { name: 'Sheraton Grand Palace', city: 'Raipur' },
-    { name: 'Radisson Blu', city: 'Raipur' },
-    { name: 'Brilliant Convention Centre', city: 'Raipur' },
-    { name: 'Wow Crest', city: 'Raipur' },
-    { name: 'Effotel by Sayaji', city: 'Raipur' },
-    { name: 'Grand Machal', city: 'Raipur' }
+    { name: 'Pujari Park', city: 'Pachpedi Naka, Raipur' },
+    { name: 'Grand Dhillon', city: 'Bhilai' },
+    { name: "Hotel Hukam's Lalit Mahal", city: 'Raipur' },
+    { name: 'Lummina', city: 'Amlidih, Raipur' },
+    { name: 'Courtyard by Marriott', city: 'Labhandi, Raipur' },
+    { name: 'Sayaji Hotel', city: 'Jivan Vihar, Raipur' },
+    { name: 'Club Paraiso', city: 'Kota, Raipur' },
+    { name: 'Agrasen Dham', city: 'Nara, Raipur' },
+    { name: 'Rajwada Resort', city: 'Raipur' },
+    { name: 'Mayfair Lake Resort', city: 'Atal Nagar, Raipur' }
   ],
 
   corporateSolutions: [
